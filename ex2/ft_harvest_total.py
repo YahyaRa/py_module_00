@@ -1,0 +1,11 @@
+print("Day 1 harvest: " , end="")
+str_day1 = input()
+day1 = float(str_day1)
+print("Day 2 harvest: ", end="")
+str_day2 = input()
+day2 = float(str_day2)
+print("Day 3 harvest: ", end="")
+str_day3 = input()
+day3 = float(str_day3)
+total = day1 + day2 + day3
+print("Total harvest:", total)

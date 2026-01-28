@@ -1,0 +1,7 @@
+print("Enter garden name: ", end= "")
+garden_name = input()
+print("Enter number of plants: ", end= "")
+number_of_plants = input()
+print("Garden: " + garden_name)
+print("Plants: " + number_of_plants)
+print("Status: Growing well!")
